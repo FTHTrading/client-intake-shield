@@ -1,0 +1,30 @@
+{
+  "name": "@fthtrading/client-intake-shield",
+  "version": "1.0.0",
+  "description": "Zero-trust client intake vetting, integer-only risk scoring, and zero-execution static pre-flight repository malware scanner.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "intake-scan": "./src/scan-repo.mjs",
+    "intake-score": "./src/intake-score.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "scan:self": "node src/scan-repo.mjs src docs sandbox"
+  },
+  "keywords": [
+    "security",
+    "zero-trust",
+    "supply-chain",
+    "contagious-interview",
+    "static-analysis",
+    "client-vetting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FTHTrading/client-intake-shield.git"
+  }
+}
