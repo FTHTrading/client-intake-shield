@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Zero-trust client intake vetting, integer-only risk scoring, and zero-execution static pre-flight repository malware scanner.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=20.0.0"
   },

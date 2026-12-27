@@ -54,4 +54,4 @@ When a client passes vetting and contract execution, inspect third-party code in
 
 ## License
 
-MIT — Copyright (c) 2026 UnyKorn LLC / FTH Trading
+Copyright (c) 2026 UnyKorn LLC / FTH Trading All rights reserved, see [LICENSE](LICENSE).
